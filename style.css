@@ -1,0 +1,141 @@
+/* Background */
+body {
+  background-image: url("bg4.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* Fix the background to viewport */
+  background-color: #000;
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+
+/* App container */
+.app {
+  width: 100%;
+  max-width: 850px;
+  padding: 40px 20px;
+  margin: 0 auto;  /* Center horizontally */
+}
+
+/* Heading */
+h1.title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #000000;
+  font-weight: 700;
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Profile pic in heading */
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #a7f3d0;
+}
+
+/* Button */
+button {
+  display: block;
+  margin: 0 auto 30px;
+  padding: 12px 30px;
+  font-size: 16px;
+  background: #000000;
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: #f1f1ff;
+  color: #000000;
+}
+
+/* User cards */
+.user {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Flex layout for details + photo */
+.user-content {
+  display: flex;
+  align-items: center;          /* vertical center */
+  justify-content: space-between;  /* details left, photo right */
+  gap: 20px;
+}
+
+/* User details */
+.user-details h3 {
+  margin: 0 0 6px;
+  color: #5b5be0;
+}
+
+.user-details p {
+  margin: 4px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+/* User photo on the right */
+.user-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #5b5be0;
+}
+
+
+/* User cards */
+.user {
+  background: #000000;               /* black background */
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  color: #ffffff;                    /* text color for contrast */
+}
+
+/* User details */
+.user-details h3 {
+  margin: 0 0 6px;
+  color: #14ff14;                   /* bright green for contrast */
+}
+
+.user-details p {
+  margin: 4px 0;
+  color: #ffffff;                    /* white text for readability */
+  font-size: 14px;
+}
+
+/* User photo on the right */
+.user-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #14ff14;        /* bright border for contrast */
+}
+
+/* Flex layout for details + photo */
+.user-content {
+  display: flex;
+  align-items: center;               
+  justify-content: space-between;    
+  gap: 20px;
+}
